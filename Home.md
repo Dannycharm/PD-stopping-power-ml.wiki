@@ -1,1 +1,1 @@
-[Instructions](https://github.com/11VA/stopping-power-ml.wiki.git)
+[Instructions](https://github.com/11VA/stopping-power-ml/wiki)
